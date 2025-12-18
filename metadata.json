@@ -1,0 +1,7 @@
+{
+  "name": "Gemini 3D Scene Explorer",
+  "description": "A high-performance 3D GLB/GLTF model viewer featuring real-time lighting, environment maps, and Gemini-powered scene analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
